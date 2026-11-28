@@ -1,4 +1,4 @@
 # Random-Cards
-Technologies Used :- HTML , CSS , JS
+Technologies Used in the Project :- HTML , CSS , JS
 <br>
 Author :- Vaibhav Shukla
