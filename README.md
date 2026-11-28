@@ -1,2 +1,2 @@
 # Random-Cards
-Make this project with HTML , CSS , JS  
+Technologies Used :- HTML , CSS , JS  
